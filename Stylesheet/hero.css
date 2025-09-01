@@ -1,0 +1,128 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: rgb(245, 245, 245);
+  
+}
+
+.hero-section{
+  width: 98vw;
+  height: 40vh;
+  background-color: rgb(18, 28, 163);
+  border-radius: 10px;
+  margin: 10px auto;
+}
+
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+.logo-ctn {
+  display: flex;
+}
+
+.get-app-btn-ctn button{
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+}
+
+.hero-note {
+  width: 80%;
+  height: 80%;
+  margin: 0 auto;
+  align-content: center;
+
+}
+
+.hero-note h1 {
+  color: white;
+  text-align: center;
+  font-size: 2.5em;
+}
+
+.hero-note p {
+  text-align: center;
+  color: white;
+  padding-top: 20px;
+  font-size: 1em;
+}
+
+.hero-btn-ctn {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-note button {
+  text-align: start;
+  padding: 15px 20px;
+  border-radius: 15px;
+  background-color: black;
+  color: white;
+  border: none;
+  margin: 0 10px;
+}
+
+.hero-btn-ctn button span {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* Main-Section */
+main {
+  
+}
+
+.main-section {
+  margin-top: 40px;
+}
+.main-section h2 {
+  text-align: center;
+}
+
+.main-section-details {
+  display: flex;
+  margin: 10px 30px;
+  gap: 30px;
+}
+
+.main-details-ctn {
+  width: 50%;
+  align-content: center;
+}
+
+.main-img-section {
+  width: 50%;
+}
+
+.main-img-section img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.details {
+  margin-top: 20px
+}
+
+/* Footer-Section */
+footer {
+  background-color: black;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+}
+.footer-section p {
+  color: white;
+  font-size: 15px;
+}

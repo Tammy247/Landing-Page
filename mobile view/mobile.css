@@ -1,0 +1,21 @@
+@media screen and (max-width: 900px) {
+  .main-section-details {
+    display: block;
+  }
+
+  .main-img-section {
+    width: 100%;
+  }
+
+  .main-details-ctn {
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 30px;
+
+  }
+
+  .details h3 {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+}
